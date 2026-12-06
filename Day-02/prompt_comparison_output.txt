@@ -1,0 +1,45 @@
+PS C:\Users\PAVITHRA V\Desktop\AI_CLASS> python .\Day-02\prompt_comparison.py
+
+CUSTOMER SUPPORT TICKET CLASSIFICATION
+=======================================================
+Model: openai/gpt-oss-120b
+Temperature: 0
+
+-------------------------------------------------------
+Ticket ID: T01
+Expected Category: Account Access
+Zero-Shot Prediction: Account Access | Correct
+Few-Shot Prediction: Account Access | Correct
+
+-------------------------------------------------------
+Ticket ID: T02
+Expected Category: Billing
+Zero-Shot Prediction: Billing | Correct
+Few-Shot Prediction: Billing | Correct
+
+-------------------------------------------------------
+Ticket ID: T03
+Expected Category: Technical Issue
+Zero-Shot Prediction: Technical Issue | Correct
+Few-Shot Prediction: Technical Issue | Correct
+
+-------------------------------------------------------
+Ticket ID: T04
+Expected Category: Refund
+Zero-Shot Prediction: Refund | Correct
+Few-Shot Prediction: Refund | Correct
+
+-------------------------------------------------------
+Ticket ID: T05
+Expected Category: Delivery
+Zero-Shot Prediction: Delivery | Correct
+Few-Shot Prediction: Delivery | Correct
+
+=======================================================
+FINAL COMPARISON RESULTS
+=======================================================
+Zero-Shot Score: 5/5
+Zero-Shot Accuracy: 100%
+Few-Shot Score: 5/5
+Few-Shot Accuracy: 100%
+Both methods achieved the same score.

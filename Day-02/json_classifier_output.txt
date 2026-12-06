@@ -1,0 +1,62 @@
+PS C:\Users\PAVITHRA V\Desktop\AI_CLASS> python .\Day-02\json_classifier.py
+
+CUSTOMER SUPPORT TICKET - JSON CLASSIFICATION
+=======================================================
+Model: openai/gpt-oss-120b
+Temperature: 0
+
+-------------------------------------------------------
+Ticket ID: T01
+Model Response:
+{
+    "ticket_id": "T01",
+    "category": "Account Access",
+    "reason": "The user forgot their password and cannot log in to their account."
+}
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T02
+Model Response:
+{
+    "ticket_id": "T02",
+    "category": "Billing",
+    "reason": "The user was charged twice for their monthly subscription, indicating a payment issue."
+}
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T03
+Model Response:
+{
+    "ticket_id": "T03",
+    "category": "Technical Issue",
+    "reason": "The ticket reports an application crash when attempting to upload a file."
+}
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T04
+Model Response:
+{
+    "ticket_id": "T04",
+    "category": "Refund",
+    "reason": "The ticket is about requesting a refund due to receiving a damaged product."
+}
+JSON Status: Valid
+
+-------------------------------------------------------
+Ticket ID: T05
+Model Response:
+{
+    "ticket_id": "T05",
+    "category": "Delivery",
+    "reason": "The ticket is about a package that has not arrived and the tracking status shows a delay."
+}
+JSON Status: Valid
+
+=======================================================
+FINAL JSON VALIDATION RESULTS
+=======================================================
+Valid JSON Responses: 5/5
+JSON Validity: 100%

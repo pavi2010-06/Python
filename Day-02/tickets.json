@@ -1,0 +1,37 @@
+
+{
+  "categories": [
+    "Account Access",
+    "Billing",
+    "Technical Issue",
+    "Refund",
+    "Delivery"
+  ],
+  "tickets": [
+    {
+      "id": "T01",
+      "message": "I forgot my password and cannot log in to my account.",
+      "expected_category": "Account Access"
+    },
+    {
+      "id": "T02",
+      "message": "I was charged twice for my monthly subscription.",
+      "expected_category": "Billing"
+    },
+    {
+      "id": "T03",
+      "message": "The application crashes whenever I try to upload a file.",
+      "expected_category": "Technical Issue"
+    },
+    {
+      "id": "T04",
+      "message": "I received a damaged product and want my money back.",
+      "expected_category": "Refund"
+    },
+    {
+      "id": "T05",
+      "message": "My package has not arrived and the tracking status is delayed.",
+      "expected_category": "Delivery"
+    }
+  ]
+}
