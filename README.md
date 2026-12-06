@@ -1,14 +1,9 @@
-\# AI-Core
 
 
-
-\## About
-
-This repository contains my AI-Core training assignments and practical exercises.
+This repository contains my AI  training assignments and practical exercises.
 
 
-
-\## Daily Assignments
+Daily Assignments
 
 
 
@@ -33,8 +28,4 @@ This repository contains my AI-Core training assignments and practical exercises
 \- Git and GitHub
 
 
-
-\## Purpose
-
-To learn and practice Artificial Intelligence concepts through hands-on assignments.
 
