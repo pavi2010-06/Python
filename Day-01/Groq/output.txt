@@ -1,0 +1,139 @@
+
+DAY 1 - GROQ
+
+1. REQUEST API (request_api.py)
+
+Output:
+(.venv) PS C:\Users\PAVITHRA V\Downloads> python .\request_api.py
+HTTP Status Code: 200
+{
+    "id": "chatcmpl-7c499598-1462-476e-a912-300eb01758df",
+    "object": "chat.completion",
+    "created": 1796540253,
+    "model": "qwen/qwen3.8-27b",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Imagine you are reading a sentence, and your job is to predict what word comes next.\n\nIn the past, simple AI robots (like early \"RNNs\" or LSTMs) read text **one word at a time**, left to right, like a person reading a book line by line. To understand the word \"bank\" in the sentence *\"I went to the bank to deposit money,\"* it had to remember everything before it. But if the sentence was very long, it would start **forgetting** the beginning by the time it reached the end. It\u2019s like trying to memorize a 100-page novel just by repeating it out loud in your head\u2014you lose track.\n\nThe **Transformer** changed the game. Here\u2019s how it works in simple terms:\n\n### 1. **No More \"Line-By-Line\" Reading**\nInstead of reading words one by one, the Transformer looks at the **entire sentence all at once**.  \nIt doesn\u2019t care about the order at first. It takes the whole sentence as a single \"image\" of words.\n\n### 2. **The \"Attention\" Mechanism (The Magic Part)**\nThis is the key innovation. While looking at the whole sentence, the Transformer decides:  \n> *\"Which words matter most for understanding *this* specific word?\"*\n\nFor example, if it\u2019s looking at the word **\"it\"** in this sentence:  \n*\"The cat sat on the mat because **it** was tired.\"*\n\nThe Transformer\u2019s \"Attention\" will heavily focus on **\"cat\"** (not \"mat\" or \"the\") to figure out that \"it\" refers to the cat. It learns that some words are more related to others than others are.\n\n- It can look at the **start** and **end** of the sentence simultaneously.\n- It can connect ideas that are far apart.\n\n### 3. **Parallel Processing (Speed!)**\nBecause it processes the whole sentence at once (not step-by-step), it can do this **in parallel**.  \nThis means Transformers train **much faster** than older models. It\u2019s like comparing:\n- **Old way**: One person writing letters, one after another, waiting for each to finish.\n- **Transformer way**: A team of 100 people writing 100 letters at the same time.\n\n---\n\n### A Simple Analogy \ud83c\udf73\nThink of making a complex curry dish.\n\n- **Old AI (RNN)**: It adds ingredients one by one, in order. If it adds too many spices early on, it forgets the fresh herbs added later.\n- **Transformer**: It looks at **all** the ingredients on the counter at once. It understands that the **cumin** pairs well with the **turmeric**, even if they were on opposite ends of the counter. It doesn\u2019t care about the order they were picked up; it cares about how they **combine**.\n\n---\n\n### Why Is This a Big Deal?\n1. **Better Context**: It understands long relationships in text (like paragraphs or whole documents).\n2. **Faster Training**: It can learn huge amounts of data quickly.\n3. **Scalable**: Adding more data and more \"layers\" (math steps) makes it significantly smarter.\n\nThis is why Transformers power modern AI like **ChatGPT**, **Google Translate**, and **GitHub Copilot**. They don\u2019t just predict the next word based on the last word\u2014they predict it based on the **meaning** of the whole conversation so far."
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.048071232,
+        "prompt_tokens": 30,
+        "prompt_time": 0.001768106,
+        "completion_tokens": 738,
+        "completion_time": 1.446604714,
+        "total_tokens": 768,
+        "total_time": 1.44837282
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_21e59ac2de",
+    "x_groq": {
+        "id": "req_01m9529fqteyxrak49ph0vqt95",
+        "seed": 768408704
+    },
+    "service_tier": "on_demand"
+}
+
+
+
+
+
+
+
+2. GROQ DEMO (1_groq_demo.py)
+
+Output:
+(.venv) PS C:\Users\PAVITHRA V\Downloads> python .\1_groq_demo.py
+**Artificial Intelligence (AI) – explained simply**
+
+1. **What it is**
+   AI is a kind of computer program that can do tasks that normally need human thinking, such as learning, recognizing patterns, making decisions, or talking.
+
+2. **How it works (the basic idea)**
+   - **Data + Rules:** The program looks at lots of examples (data) and learns rules from them.
+   - **Learning:** It keeps adjusting those rules to get better, just like how we learn from experience.
+   - **Doing the job:** Once it’s learned enough, it can apply those rules to new situations.
+
+3. **Everyday examples**
+   - **Voice assistants** (Siri, Alexa) understand spoken words and answer questions.
+   - **Recommendations** (Netflix, YouTube) suggest movies or videos you might like.
+   - **Spam filters** in email spot unwanted messages.
+   - **Smart photos** (your phone can recognize faces and objects).
+   - **Self‑driving cars** use AI to see the road, decide when to turn, and avoid obstacles.
+
+4. **Why it feels “smart”**
+   - **Pattern recognition:** AI can spot tiny patterns in huge amounts of data that humans would miss.
+   - **Speed:** It can process information millions of times faster than a person.
+   - **Adaptability:** Some AI systems keep improving as they get more data.
+
+5. **Limits**
+   - AI only knows what it’s been taught; it can’t think outside its training.
+   - It doesn’t have feelings, common sense, or true understanding—just statistical guesses.
+   - If the data it learns from is biased or wrong, its results will be too.
+
+6. **A simple analogy**
+   Imagine teaching a child to identify animals. You show many pictures of dogs, cats, and birds, telling the child “this is a dog,” “this is a cat,” etc. Over time the child learns the visual cues (pointy ears, whiskers, size) and can label a new animal picture correctly. AI does the same thing, only the “child” is a computer program and the “pictures” can be anything—text, sounds, sensor readings, etc.
+
+**In short:** AI is a set of computer techniques that let machines learn from data and perform tasks that normally require human intelligence, such as seeing, hearing, speaking, and deciding. It’s powerful, but it’s still a tool that works within the limits of the data and rules it’s given.
+
+
+
+
+
+
+
+
+
+
+
+
+3. GROQ MESSAGE RESPONSE (2_groq_message_response.py)
+
+Output:
+(.venv) PS C:\Users\PAVITHRA V\Downloads> python .\2_groq_message_response.py
+Call 1 (list):
+A Python list is an ordered collection of items that can be changed (added, removed, or modified) and can hold values of different types. You create a list by placing comma‑separated items inside square brackets.
+
+```python
+fruits = ["apple", "banana", "cherry"]
+print(fruits[1])   # Output: banana
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is a mutable collection that stores data as **key‑value pairs**, where each unique key maps to a value. You can quickly retrieve, add, or modify values by referencing their keys.
+
+```python
+# Example: a simple phone book dictionary
+phone_book = {"Alice": "555‑1234", "Bob": "555‑5678"}
+print(phone_book["Alice"])   # Output: 555-1234
+```
+
+
+
+4. GROQ CHAT (3_groq_chat.py)
+
+Output:
+(.venv) PS C:\Users\PAVITHRA V\Downloads> python .\3_groq_chat.py
+Chat Turn 1:
+You can iterate over a list with a `for` loop, which gives you each element one at a time. Inside the loop you can perform any action, such as printing the item.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for fruit in items:
+    print(fruit)
+```
+Chat Turn 2 (remembers Turn 1):
+Use an `if` check inside the loop to keep only the elements whose first character is `'m'`.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for i in items:
+    if i.startswith('m'):        # true only for strings that begin with 'm'
+        print(i)
+```
